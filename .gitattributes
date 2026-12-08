@@ -1,0 +1,5 @@
+downloads/fontes/Godot_v4.7.2-stable_win64.exe filter=lfs diff=lfs merge=lfs -text
+downloads/celular/*.apk filter=lfs diff=lfs merge=lfs -text
+downloads/pc/*.exe filter=lfs diff=lfs merge=lfs -text
+downloads/pc-fraco/SimuladorDrone-OptiPlex.zip filter=lfs diff=lfs merge=lfs -text
+downloads/fontes/voo_e88_recursos.zip filter=lfs diff=lfs merge=lfs -text
