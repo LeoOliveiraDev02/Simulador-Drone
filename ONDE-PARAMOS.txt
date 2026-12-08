@@ -1,6 +1,11 @@
 ﻿SIMULADOR DE DRONE — ONDE PARAMOS
 =================================
 
+>>> 08/12/2026 - DOWNLOADS ORGANIZADOS NO GITHUB <<<
+  Evolucao em relacao a 22/11: os arquivos baixaveis agora tem pasta propria (downloads/pc-fraco, downloads/fontes)
+  com LEIA-ME; os arquivos acima de 100 MB (APK, instaladores, zip do OptiPlex, voo_e88_recursos, Godot)
+  ainda estao so no PC e estao listados em downloads/PENDENTES.md.
+
 >>> NOITE DE 21 PARA 22/11/2026 — MAPA 3 (USINA) FEITO + CONCEITOS DOS MAPAS 4 E 5 <<<
   [x] Mapa 3 — Usina siderúrgica abandonada (/Game/Mapas/Usina), feito por código:
       blender/gerar_usina.py (FBX + layout_usina.json) -> unreal/construir_usina.py (texturas Poly Haven CC0 em
