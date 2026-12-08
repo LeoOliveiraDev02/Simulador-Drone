@@ -4,7 +4,8 @@
 >>> 08/12/2026 - DOWNLOADS ORGANIZADOS NO GITHUB <<<
   Evolucao em relacao a 22/11: os arquivos baixaveis agora tem pasta propria (downloads/pc-fraco, downloads/fontes)
   com LEIA-ME; os arquivos acima de 100 MB (APK, instaladores, zip do OptiPlex, voo_e88_recursos, Godot)
-  ainda estao so no PC e estao listados em downloads/PENDENTES.md.
+  foram enviados com Git LFS (downloads/celular, downloads/pc, downloads/pc-fraco, downloads/fontes), todos
+  conferidos byte a byte (mesmo tamanho do PC).
 
 >>> NOITE DE 21 PARA 22/11/2026 — MAPA 3 (USINA) FEITO + CONCEITOS DOS MAPAS 4 E 5 <<<
   [x] Mapa 3 — Usina siderúrgica abandonada (/Game/Mapas/Usina), feito por código:
